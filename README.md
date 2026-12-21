@@ -4,7 +4,7 @@
 
 * 온라인 서점에서 판매중입니다. [교보문고](https://gilbut.co/c/26096942mO) [Yes24](https://gilbut.co/c/26093663FJ) [알라딘](https://gilbut.co/c/26099048zK)
 * 에러타 페이지: https://tensorflow.blog/kerasdl3/
-* 유튜브에서 동영상 강의를 제공합니다(준비중).
+* 유튜브에서 [동영상 강의](https://www.youtube.com/playlist?list=PLZYW52J1PIbU)를 제공합니다.
 
 <img src="https://i0.wp.com/tensorflow.blog/wp-content/uploads/2026/09/5800019501026001.jpg?w=400">
 
